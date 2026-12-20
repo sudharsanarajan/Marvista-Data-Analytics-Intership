@@ -1,0 +1,23 @@
+{
+    "overall_conversion_rate_percent": 6.0,
+    "total_users": 2000,
+    "purchasing_users": 120,
+    "biggest_drop_off_stage": "purchase",
+    "best_channel": "Email",
+    "lowest_channel": "YouTube",
+    "best_device": "Mobile",
+    "insights": [
+        "The overall purchase conversion rate is 6.00%.",
+        "120 out of 2000 users completed a purchase.",
+        "The largest percentage drop-off occurs after the purchase stage, with 74.95% of users lost from the previous stage.",
+        "Email is the highest-converting channel at 14.19%.",
+        "YouTube is the lowest-converting channel at 2.12%.",
+        "Mobile has the highest device conversion rate at 6.74%."
+    ],
+    "recommendations": [
+        "Investigate the purchase stage. Review page usability, content clarity and the next-step experience to understand why users leave.",
+        "Study the campaign strategy used by Email and test whether its successful practices can be applied to other channels.",
+        "Review the campaigns from YouTube. Check audience targeting, campaign messaging and landing-page relevance before changing the budget.",
+        "Evaluate the user experience on Mobile and compare it with other devices to identify potential usability improvements."
+    ]
+}

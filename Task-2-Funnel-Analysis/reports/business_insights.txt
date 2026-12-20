@@ -1,0 +1,28 @@
+MARKETING FUNNEL INTELLIGENCE
+=======================================================
+
+KEY PERFORMANCE INDICATORS
+-------------------------------------------------------
+Total users: 2000
+Purchasing users: 120
+Overall conversion rate: 6.00%
+
+AUTOMATED BUSINESS INSIGHTS
+-------------------------------------------------------
+1. The overall purchase conversion rate is 6.00%.
+2. 120 out of 2000 users completed a purchase.
+3. The largest percentage drop-off occurs after the purchase stage, with 74.95% of users lost from the previous stage.
+4. Email is the highest-converting channel at 14.19%.
+5. YouTube is the lowest-converting channel at 2.12%.
+6. Mobile has the highest device conversion rate at 6.74%.
+
+BUSINESS RECOMMENDATIONS
+-------------------------------------------------------
+1. Investigate the purchase stage. Review page usability, content clarity and the next-step experience to understand why users leave.
+2. Study the campaign strategy used by Email and test whether its successful practices can be applied to other channels.
+3. Review the campaigns from YouTube. Check audience targeting, campaign messaging and landing-page relevance before changing the budget.
+4. Evaluate the user experience on Mobile and compare it with other devices to identify potential usability improvements.
+
+DATA NOTE
+-------------------------------------------------------
+This analysis uses a synthetic dataset. The results demonstrate an analytical workflow and should not be interpreted as actual market performance.
