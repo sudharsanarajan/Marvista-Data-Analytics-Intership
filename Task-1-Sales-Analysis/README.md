@@ -47,14 +47,40 @@ Project Features
 Folder Structure
 
 Task-1-Sales-Analysis/
+│
 ├── data/
 │   ├── raw/
+│   │   └── sales_dataset.csv
+│   │
 │   └── processed/
+│       └── cleaned_sales.csv
+│
 ├── src/
-├── reports/
+│   ├── inspect_sales.py
+│   ├── clean_data.py
+│   ├── monthly_analysis.py
+│   ├── sales_analysis.py
+│   ├── visualization.py
+│   └── final_report.py
+│
 ├── charts/
-├── README.md
-└── .venv/ (excluded from GitHub)
+│   ├── region_sales.png
+│   └── monthly_sales.png
+│
+├── reports/
+│   └── sales_performance_report.xlsx
+│   └── monthly_sales_reports.csv
+│   └── product_pivot.csv
+│   └── region_pivot.csv
+│   └── sales_by_product.csv
+│   └── sales_by_region.csv
+│   └── sales_by_salesperson.csv
+│   └── salesperson_pivot.csv
+│   └── top_5_salespeople.csv
+│   └── top_10_products.csv
+│
+└── README.md
+
 
 How to Run
 
