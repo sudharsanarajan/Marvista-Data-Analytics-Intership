@@ -1,0 +1,19 @@
+{
+    "original_records": 1067371,
+    "combined_years": [
+        "2009-2010",
+        "2010-2011"
+    ],
+    "initial_missing_customer_ids": 243007,
+    "initial_duplicate_rows": 34335,
+    "missing_required_records_removed": 235151,
+    "cancelled_invoice_records_removed": 18390,
+    "invalid_quantity_or_price_records_removed": 70,
+    "final_records": 779425,
+    "unique_customers": 5878,
+    "unique_invoices": 36969,
+    "date_min": "2009-12-01 07:45:00",
+    "date_max": "2011-12-09 12:50:00",
+    "total_revenue": 17374804.27,
+    "remaining_missing_values": 0
+}

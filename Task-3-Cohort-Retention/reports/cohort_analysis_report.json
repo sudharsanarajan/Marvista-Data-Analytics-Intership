@@ -1,0 +1,9 @@
+{
+    "total_customers": 5878,
+    "total_cohorts": 25,
+    "first_cohort": "2009-12",
+    "last_cohort": "2011-12",
+    "maximum_cohort_age": 24,
+    "retention_method": "Purchase-based monthly cohort retention",
+    "cohort_definition": "Customer's first recorded purchase month"
+}

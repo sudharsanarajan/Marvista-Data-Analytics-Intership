@@ -1,0 +1,85 @@
+CUSTOMER COHORT BUSINESS INSIGHTS
+=============================================
+
+AVERAGE RETENTION BY MONTH
+-----------------------------------
+Month 0: 100.0%
+Month 1: 21.17%
+Month 2: 21.92%
+Month 3: 21.62%
+Month 4: 20.54%
+Month 5: 18.84%
+Month 6: 17.82%
+Month 7: 17.66%
+Month 8: 15.62%
+Month 9: 15.26%
+Month 10: 15.0%
+Month 11: 16.41%
+Month 12: 18.24%
+Month 13: 16.71%
+Month 14: 15.67%
+Month 15: 16.52%
+Month 16: 17.19%
+Month 17: 17.74%
+Month 18: 16.78%
+Month 19: 19.3%
+Month 20: 19.96%
+Month 21: 18.76%
+Month 22: 20.3%
+Month 23: 23.23%
+Month 24: 19.69%
+
+COHORT PERFORMANCE
+-----------------------------------
+
+Month 1
+Best cohort: 2009-12 (35.29%)
+Lowest cohort: 2010-12 (9.21%)
+Cohorts compared: 24
+
+Month 3
+Best cohort: 2009-12 (42.51%)
+Lowest cohort: 2010-12 (9.21%)
+Cohorts compared: 22
+
+Month 6
+Best cohort: 2009-12 (37.7%)
+Lowest cohort: 2010-12 (5.26%)
+Cohorts compared: 19
+
+RETENTION DROP-OFF
+-----------------------------------
+Month 0 to Month 1: 78.83 percentage points
+Month 1 to Month 2: -0.76 percentage points
+Month 2 to Month 3: 0.31 percentage points
+Month 3 to Month 4: 1.07 percentage points
+Month 4 to Month 5: 1.7 percentage points
+Month 5 to Month 6: 1.02 percentage points
+Month 6 to Month 7: 0.16 percentage points
+Month 7 to Month 8: 2.04 percentage points
+Month 8 to Month 9: 0.37 percentage points
+Month 9 to Month 10: 0.26 percentage points
+Month 10 to Month 11: -1.42 percentage points
+Month 11 to Month 12: -1.83 percentage points
+Month 12 to Month 13: 1.53 percentage points
+Month 13 to Month 14: 1.04 percentage points
+Month 14 to Month 15: -0.84 percentage points
+Month 15 to Month 16: -0.68 percentage points
+Month 16 to Month 17: -0.55 percentage points
+Month 17 to Month 18: 0.97 percentage points
+Month 18 to Month 19: -2.52 percentage points
+Month 19 to Month 20: -0.66 percentage points
+Month 20 to Month 21: 1.2 percentage points
+Month 21 to Month 22: -1.53 percentage points
+Month 22 to Month 23: -2.94 percentage points
+Month 23 to Month 24: 3.54 percentage points
+
+BUSINESS OBSERVATIONS
+-----------------------------------
+1. Average Month 1 retention is 21.17%.
+2. Average Month 3 retention is 21.62%.
+3. Average Month 6 retention is 17.82%.
+4. The largest average retention decline occurs during Month 0 to Month 1, with a drop of 78.83 percentage points.
+5. Month 1: 2009-12 is the highest-retention cohort at 35.29%, while 2010-12 is the lowest at 9.21%.
+6. Month 3: 2009-12 is the highest-retention cohort at 42.51%, while 2010-12 is the lowest at 9.21%.
+7. Month 6: 2009-12 is the highest-retention cohort at 37.7%, while 2010-12 is the lowest at 5.26%.

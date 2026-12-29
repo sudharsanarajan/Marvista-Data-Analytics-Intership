@@ -1,0 +1,92 @@
+{
+    "analysis_type": "Purchase-Based Customer Cohort Retention",
+    "average_retention_by_month": {
+        "Month 0": 100.0,
+        "Month 1": 21.17,
+        "Month 2": 21.92,
+        "Month 3": 21.62,
+        "Month 4": 20.54,
+        "Month 5": 18.84,
+        "Month 6": 17.82,
+        "Month 7": 17.66,
+        "Month 8": 15.62,
+        "Month 9": 15.26,
+        "Month 10": 15.0,
+        "Month 11": 16.41,
+        "Month 12": 18.24,
+        "Month 13": 16.71,
+        "Month 14": 15.67,
+        "Month 15": 16.52,
+        "Month 16": 17.19,
+        "Month 17": 17.74,
+        "Month 18": 16.78,
+        "Month 19": 19.3,
+        "Month 20": 19.96,
+        "Month 21": 18.76,
+        "Month 22": 20.3,
+        "Month 23": 23.23,
+        "Month 24": 19.69
+    },
+    "cohort_performance": {
+        "Month 1": {
+            "best_cohort": "2009-12",
+            "best_retention": 35.29,
+            "lowest_cohort": "2010-12",
+            "lowest_retention": 9.21,
+            "cohorts_compared": 24
+        },
+        "Month 3": {
+            "best_cohort": "2009-12",
+            "best_retention": 42.51,
+            "lowest_cohort": "2010-12",
+            "lowest_retention": 9.21,
+            "cohorts_compared": 22
+        },
+        "Month 6": {
+            "best_cohort": "2009-12",
+            "best_retention": 37.7,
+            "lowest_cohort": "2010-12",
+            "lowest_retention": 5.26,
+            "cohorts_compared": 19
+        }
+    },
+    "retention_drop_off": {
+        "Month 0 to Month 1": 78.83,
+        "Month 1 to Month 2": -0.76,
+        "Month 2 to Month 3": 0.31,
+        "Month 3 to Month 4": 1.07,
+        "Month 4 to Month 5": 1.7,
+        "Month 5 to Month 6": 1.02,
+        "Month 6 to Month 7": 0.16,
+        "Month 7 to Month 8": 2.04,
+        "Month 8 to Month 9": 0.37,
+        "Month 9 to Month 10": 0.26,
+        "Month 10 to Month 11": -1.42,
+        "Month 11 to Month 12": -1.83,
+        "Month 12 to Month 13": 1.53,
+        "Month 13 to Month 14": 1.04,
+        "Month 14 to Month 15": -0.84,
+        "Month 15 to Month 16": -0.68,
+        "Month 16 to Month 17": -0.55,
+        "Month 17 to Month 18": 0.97,
+        "Month 18 to Month 19": -2.52,
+        "Month 19 to Month 20": -0.66,
+        "Month 20 to Month 21": 1.2,
+        "Month 21 to Month 22": -1.53,
+        "Month 22 to Month 23": -2.94,
+        "Month 23 to Month 24": 3.54
+    },
+    "largest_retention_drop": {
+        "period": "Month 0 to Month 1",
+        "percentage_point_drop": 78.83
+    },
+    "business_observations": [
+        "Average Month 1 retention is 21.17%.",
+        "Average Month 3 retention is 21.62%.",
+        "Average Month 6 retention is 17.82%.",
+        "The largest average retention decline occurs during Month 0 to Month 1, with a drop of 78.83 percentage points.",
+        "Month 1: 2009-12 is the highest-retention cohort at 35.29%, while 2010-12 is the lowest at 9.21%.",
+        "Month 3: 2009-12 is the highest-retention cohort at 42.51%, while 2010-12 is the lowest at 9.21%.",
+        "Month 6: 2009-12 is the highest-retention cohort at 37.7%, while 2010-12 is the lowest at 5.26%."
+    ]
+}
