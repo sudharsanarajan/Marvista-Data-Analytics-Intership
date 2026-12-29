@@ -38,24 +38,43 @@ Dashboard Features
 
 Project Structure
 
-Task-2-Marketing-Funnel/
+Task-2-Funnel-Analysis/
 │
 ├── data/
 │   ├── raw/
+│   │   └── marketing_events.csv
+│   │
 │   └── processed/
+│       └── cleaned_marketing_events.csv
+│       └── channel_analysis.csv
+│       └── device_analysis.csv
+│       └── funnel_summary.csv
 │
 ├── src/
-│   ├── generate_report.py
-│   └── analysis scripts
+│   ├── generate_dataset.py
+│   ├── clean_data.py
+│   ├── funnel_analysis.py
+│   ├── segment_analysis.py
+│   ├── visualization.py
+│   ├── business_insights.py
+│   └── generate_report.py
+│
+├── charts/
+│   ├── marketing_funnel.png
+│   ├── channel_performance.png
+│   ├── device_performance.png
 │
 ├── reports/
-│   ├── Marketing_Funnel_Business_Report.xlsx
-│   ├── data_quality_report.json
+│   ├──Marketing_Funnel_Business_
+               Report.xlsx
 │   └── business_insights.json
+│   └── data_quality_report.json
+│   └── business_insights.txt
+│   └── funnel_analysis.json
 │
 ├── app.py
-├── README.md
-└── requirements.txt
+└── README.md
+
 
 How to Run
 
